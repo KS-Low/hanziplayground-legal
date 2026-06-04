@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hanzi Playground — Legal</title>
+<script>
+  // Auto-redirect to the language matching the browser's first preference;
+  // anything starting with "zh" → Chinese, otherwise → English.
+  (function () {
+    var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+    var target = lang.indexOf('zh') === 0 ? 'privacy-zh.html' : 'privacy-en.html';
+    location.replace(target);
+  })();
+</script>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
+    max-width: 480px;
+    margin: 80px auto;
+    padding: 0 20px;
+    color: #2e1e14;
+    background: #fff8ef;
+    line-height: 1.6;
+    text-align: center;
+  }
+  h1 { font-size: 22px; }
+  a { color: #c2410c; font-weight: 700; text-decoration: none; margin: 0 12px; }
+</style>
+</head>
+<body>
+<noscript>
+  <h1>Hanzi Playground — Legal Documents</h1>
+  <p>
+    <a href="privacy-zh.html">中文 隐私政策</a>
+    <a href="privacy-en.html">English Privacy Policy</a>
+  </p>
+</noscript>
+</body>
+</html>
